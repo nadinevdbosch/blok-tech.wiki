@@ -11,7 +11,7 @@ Wanneer de browsers de ‘cutting the mustard’ test niet doorstaan, krijgen ze
 Wanneer de browser de test wel doorstaat wordt de javaScript ingeladen en wordt de class ‘enhanced’ aan de html tag toegevoegd. Aan deze class kan je dan css koppelen die alleen voor moderne browsers beschikbaar is.
 
 ## Geen liften maar roltrappen
-Zelf vind ik de vergelijking van Chrstian Heilman heel sterk. Hij vergelijkt progressive enhancement met liften en roltrappen. Het is namelijk zo dat wanneer een lift kapot is, je er niks meer aan hebt. Een roltrap daarintegen is wanneer hij buiten werking is, nog steeds te gebruiken als een trap. 
+Zelf vind ik de vergelijking van Christian Heilman heel sterk. Hij vergelijkt progressive enhancement met liften en roltrappen. Het is namelijk zo dat wanneer een lift kapot is, je er niks meer aan hebt. Een roltrap daarintegen is wanneer hij buiten werking is, nog steeds te gebruiken als een trap. 
 
 ## Bronnen
 * Silver, A. (2018, 25 april). Progressive enhancement explained simply - Adam Silver. Geraadpleegd op 19 mei 2020, van https://medium.com/@adambsilver/progressive-enhancement-explained-simply-32dd1dc9e064

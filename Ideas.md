@@ -1,0 +1,1 @@
+![brainstorm](https://github.com/nadinevdbosch/blok-tech/blob/master/images/ideas.pdf)

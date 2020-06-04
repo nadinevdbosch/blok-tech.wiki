@@ -1,0 +1,1 @@
+![styleguideV2](https://github.com/nadinevdbosch/blok-tech/blob/master/images/styleguide3.png)

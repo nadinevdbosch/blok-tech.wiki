@@ -6,6 +6,7 @@
 * [Jobstory](https://github.com/nadinevdbosch/blok-tech/wiki/Jobstory)
 * [Schetsen en wireflow](https://github.com/nadinevdbosch/blok-tech/wiki/Schetsen-en-wireflow)
 * [Static site](https://github.com/nadinevdbosch/blok-tech/wiki/Static-site)
+* [Technical research](https://github.com/nadinevdbosch/blok-tech/wiki/Technical-research)
 
 # Backend
 

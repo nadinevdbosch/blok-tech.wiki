@@ -15,15 +15,15 @@ sayHello(name)
 
 Lijst met verbeterpunten:
 1) Expected one space between ')' and '{'.
-function sayHello(name){
+```function sayHello(name){```
 2) Expected 'use strict' before 'alert'.
-alert("Hello " + name);
+```alert("Hello " + name);```
 3) Undeclared 'name'.
-name = "Douglas Crockford";
+```name = "Douglas Crockford";```
 4) Undeclared 'name'.
-sayHello(name)
+```sayHello(name)```
 5) Expected ';' and instead saw '(end)'.
-sayHello(name)
+```sayHello(name)```
 
 
 ## Ik heb gekeken naar 2 soorten linters: JSlint en ESlint

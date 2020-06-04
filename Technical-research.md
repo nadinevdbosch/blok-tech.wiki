@@ -70,12 +70,12 @@ Al met al kies ik toch voor VSCode vanwege de vele basisfunctionaliteiten die he
 
 # Extension
 Ik heb onderzoek gedaan naar handige extensions voor VSCode en heb de volgende extensions geïnstalleerd:
-* Emmet - Met Emmet kan je gemakkelijk een html pagina opzetten. Er zitten veel handige functionaliteiten bij waarbij je sneller en makkelijker code kan schrijven. 
-* Material theme - Met Material theme kan je verschillende kleuren thema's kiezen. Zelf heb ik gekozen voor ocean high contrast.
-* Material icon theme - Material icon theme zorgt ervoor dat er icoontjes voor de bestanden komen te staan. Op deze manier zie in één oog opslag in welke soort bestanden je aan het werk bent.
-* CSS peek - CSS peek is erg handig als je een lange stylesheet hebt. Wanneer je in een html document op een class klikt, zie je welke styling het heeft. Ook kan je vanaf hier doorlinken naar de plek in het stylesheet om het aan te passen.
-* Auto rename Tag - Met Auto rename Tag kan je gemakkelijk html tags aanpassen. Wanneer je de begin-tag aanpast, wordt namelijk automatisch de sluitingstag aangepast. Dit is vooral handig als je grote blokken code hebt.
-* Bracket pair colorizer 2 - Hiermee krijgen je brackets, haakjes etc. ook een kleur waardoor je ze makkelijker kan onderscheiden. De kleuren kan ze zelf instellen.
+* **Emmet** - Met Emmet kan je gemakkelijk een html pagina opzetten. Er zitten veel handige functionaliteiten bij waarbij je sneller en makkelijker code kan schrijven. 
+* **Material theme** - Met Material theme kan je verschillende kleuren thema's kiezen. Zelf heb ik gekozen voor ocean high contrast.
+* **Material icon theme** - Material icon theme zorgt ervoor dat er icoontjes voor de bestanden komen te staan. Op deze manier zie in één oog opslag in welke soort bestanden je aan het werk bent.
+* **CSS peek** - CSS peek is erg handig als je een lange stylesheet hebt. Wanneer je in een html document op een class klikt, zie je welke styling het heeft. Ook kan je vanaf hier doorlinken naar de plek in het stylesheet om het aan te passen.
+* **Auto rename Tag** - Met Auto rename Tag kan je gemakkelijk html tags aanpassen. Wanneer je de begin-tag aanpast, wordt namelijk automatisch de sluitingstag aangepast. Dit is vooral handig als je grote blokken code hebt.
+* **Bracket pair colorizer 2** - Hiermee krijgen je brackets, haakjes etc. ook een kleur waardoor je ze makkelijker kan onderscheiden. De kleuren kan ze zelf instellen.
 
 ### Bronnen Extensions
 * codeSTACKr. (2019). Top 10 Best VS Code Extensions (2020) [Videobestand]. Geraadpleegd van https://www.youtube.com/watch?v=c5GAS_PMXDs
@@ -106,5 +106,15 @@ Omdat EJS meer weg heeft van javascript, vind ik dit makkelijker te begrijpen. H
 * Handlebars. (z.d.). Geraadpleegd op 17 mei 2020, van https://handlebarsjs.com/
 
 # Packages
+Voor mijn feature gebruik ik de volgende packages:
+* ** nodemon** - Nodemon zorgt ervoor dat mijn server opnieuw opgestart wordt wanneer ik een bestand heb aangepast. Deze package heb ik gekozen omdat dit een erg handige functie hebt als je vele aanpassingen moet doen aan je project. Zo hoef je niet telkens de server handmatig op te starten.
+* ** ejs** - EJS is een template engine. Deze gebruik ik om statische template files toe te passen in mijn applicatie. Waarom ik voor EJS als template engine heb gekozen heb ik al eerder beschreven.
+* ** express** - Express gebruik ik om mijn server op te draaien. 
+* ** body-parser** - Body-parser gebruik ik om informatie op te halen uit het formulier. Ik heb hiermee leren werken tijdens de input opdracht van backend
+* ** mongodb** - Mongodb heb ik nodig om verbinding te kunnen maken met mijn database. Ook gebruik ik het om data toe te voegen, aan te passen en te verwijderen.
+* ** array-find** - Array-find spreekt voor zichzelf. Het vind array elementen. Deze package gebruik ik om arrays op te halen uit mijn database.
+* ** multer** - Multer gebruik ik om een profielfoto te kunnen uploaden voor op je profiel. Multer is hiervoor de meest bekende package.
+* ** dotenv** - Dotenv heb ik nodig om belangrijke informatie, die ik heb opgeslagen in een .env bestand, op te halen. Dit gebruik ik voor de naam van mijn database en mijn URI.
+
 
 

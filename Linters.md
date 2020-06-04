@@ -38,6 +38,6 @@ Dit is ook weer een groot nadeel. De regels kunnen niet worden gewijzigd of word
 De grootste reden dan programmeurs voor ESlint kiezen omdat het heel erg configureerbaar is. Dit houd in dat je zelf de regels kan aanpassen. Ook kan je zelf regels toevoegen.
 ESlint heeft ook een goede ondersteuning voor ES6 en je kan regels toepassen voor Node. Al deze voordelen hebben mij ervan overtuigd dat ESlint voor mij een betere Linter is den ESlint. Met de onderstaande code kan je gemakkelijk alle aanbevolen rules toevoegen.
 
-‘’’ "extends": "eslint:recommended" ‘’’
+``` "extends": "eslint:recommended" ```
 
 

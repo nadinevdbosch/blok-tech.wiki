@@ -107,14 +107,14 @@ Omdat EJS meer weg heeft van javascript, vind ik dit makkelijker te begrijpen. H
 
 # Packages
 Voor mijn feature gebruik ik de volgende packages:
-* ** nodemon** - Nodemon zorgt ervoor dat mijn server opnieuw opgestart wordt wanneer ik een bestand heb aangepast. Deze package heb ik gekozen omdat dit een erg handige functie hebt als je vele aanpassingen moet doen aan je project. Zo hoef je niet telkens de server handmatig op te starten.
-* ** ejs** - EJS is een template engine. Deze gebruik ik om statische template files toe te passen in mijn applicatie. Waarom ik voor EJS als template engine heb gekozen heb ik al eerder beschreven.
-* ** express** - Express gebruik ik om mijn server op te draaien. 
-* ** body-parser** - Body-parser gebruik ik om informatie op te halen uit het formulier. Ik heb hiermee leren werken tijdens de input opdracht van backend
-* ** mongodb** - Mongodb heb ik nodig om verbinding te kunnen maken met mijn database. Ook gebruik ik het om data toe te voegen, aan te passen en te verwijderen.
-* ** array-find** - Array-find spreekt voor zichzelf. Het vind array elementen. Deze package gebruik ik om arrays op te halen uit mijn database.
-* ** multer** - Multer gebruik ik om een profielfoto te kunnen uploaden voor op je profiel. Multer is hiervoor de meest bekende package.
-* ** dotenv** - Dotenv heb ik nodig om belangrijke informatie, die ik heb opgeslagen in een .env bestand, op te halen. Dit gebruik ik voor de naam van mijn database en mijn URI.
+* **nodemon** - Nodemon zorgt ervoor dat mijn server opnieuw opgestart wordt wanneer ik een bestand heb aangepast. Deze package heb ik gekozen omdat dit een erg handige functie hebt als je vele aanpassingen moet doen aan je project. Zo hoef je niet telkens de server handmatig op te starten.
+* **ejs** - EJS is een template engine. Deze gebruik ik om statische template files toe te passen in mijn applicatie. Waarom ik voor EJS als template engine heb gekozen heb ik al eerder beschreven.
+* **express** - Express gebruik ik om mijn server op te draaien. 
+* **body-parser** - Body-parser gebruik ik om informatie op te halen uit het formulier. Ik heb hiermee leren werken tijdens de input opdracht van backend
+* **mongodb** - Mongodb heb ik nodig om verbinding te kunnen maken met mijn database. Ook gebruik ik het om data toe te voegen, aan te passen en te verwijderen.
+* **array-find** - Array-find spreekt voor zichzelf. Het vind array elementen. Deze package gebruik ik om arrays op te halen uit mijn database.
+* **multer** - Multer gebruik ik om een profielfoto te kunnen uploaden voor op je profiel. Multer is hiervoor de meest bekende package.
+* **dotenv** - Dotenv heb ik nodig om belangrijke informatie, die ik heb opgeslagen in een .env bestand, op te halen. Dit gebruik ik voor de naam van mijn database en mijn URI.
 
 
 

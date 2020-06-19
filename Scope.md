@@ -77,3 +77,9 @@ console.log(hobby); // Uncaught ReferenceError: likes is not defined
 console.log(age); // Uncaught ReferenceError: age is not defined
 ```
 
+## Bronnen
+* Rascia, T. (2020, 30 maart). Understanding Variables, Scope, and Hoisting in JavaScript. Geraadpleegd op 2 juni 2020, van https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript
+
+* Ahmed, H. (2017, 15 februari). Understanding Scope in JavaScript. Geraadpleegd op 1 juni 2020, van https://scotch.io/tutorials/understanding-scope-in-javascript
+
+* Salcescu, C. (2020, 30 april). An introduction to scope in JavaScript. Geraadpleegd op 2 juni 2020, van https://www.freecodecamp.org/news/an-introduction-to-scope-in-javascript-cbd957022652/

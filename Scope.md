@@ -20,7 +20,7 @@ function functionOne() {
 // Global Scope
 function FunctionThree {
    	//Local Scope #3
-	Console.log(number); // logs ‘undefined’
+	Console.log(number); // Uncaught ReferenceError: number is not defined
 }
 // Global Scope
 ```
@@ -60,5 +60,22 @@ if (true) {
 console.log(name); // logs 'Nadine'
 ```
 
+ES6 introduceerde de keywords let en const. Deze keywords kunnen gebruikt worden in plaats van het var keyword. Deze creëeren wél een nieuwe scope (zie onderstaande code). 
 
-## var, const & let
+```
+if (true) {
+    // this 'if' conditional block doesn't create a scope
+
+    // name is in the global scope because of the 'var' keyword
+    var name = 'Nadine';
+    // hobby is in the local scope because of the 'let' keyword
+    let hobby = 'Sleeping';
+    // age is in the local scope because of the 'const' keyword
+    const age = 20 ;
+}
+
+console.log(name); // logs 'Nadine'
+console.log(hobby); // Uncaught ReferenceError: likes is not defined
+console.log(age); // Uncaught ReferenceError: age is not defined
+```
+

@@ -10,16 +10,16 @@ Wanneer een variabel binnen een functie wordt gedefinieerd, kan het alleen binne
 ```
 // Global Scope
 function functionOne() {
-    	//Local Scope #1
+    	//Local Scope 1
 	var number = 10
     function functionTwo() {
-        // Local Scope #2
+        // Local Scope 2
     }
 }
 
 // Global Scope
 function FunctionThree {
-   	//Local Scope #3
+   	//Local Scope 3
 	Console.log(number); // Uncaught ReferenceError: number is not defined
 }
 // Global Scope
@@ -53,8 +53,7 @@ Wanneer je bijvoorbeeld if, switch, for en while statements gebruikt terwijl ze 
 
 ```
 if (true) {
-    // this 'if' conditional block doesn't create a new scope
-    var name = 'Nadine'; // name is still in the global scope
+    var name = 'Nadine'; // nog steeds in de global scope
 }
 
 console.log(name); // logs 'Nadine'
@@ -64,13 +63,12 @@ ES6 introduceerde de keywords let en const. Deze keywords kunnen gebruikt worden
 
 ```
 if (true) {
-    // this 'if' conditional block doesn't create a scope
 
-    // name is in the global scope because of the 'var' keyword
+    // name is in de global scope vanwege het 'var' keyword
     var name = 'Nadine';
-    // hobby is in the local scope because of the 'let' keyword
+    // hobby is in de local scope vanwege het 'let' keyword
     let hobby = 'Sleeping';
-    // age is in the local scope because of the 'const' keyword
+    // age is in de local scope vanwege het 'const' keyword
     const age = 20 ;
 }
 

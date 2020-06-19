@@ -11,4 +11,5 @@
 * [Technical research](https://github.com/nadinevdbosch/blok-tech/wiki/Technical-research)
 
 # frontend
-[Progressive enhancement](https://github.com/nadinevdbosch/blok-tech/wiki/Progressive-enhancement)
+* [Progressive enhancement](https://github.com/nadinevdbosch/blok-tech/wiki/Progressive-enhancement)
+* [Scope](https://github.com/nadinevdbosch/blok-tech/wiki/Scope)

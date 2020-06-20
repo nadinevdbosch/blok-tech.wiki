@@ -8,7 +8,7 @@ Het this keyword kan dus verschillende waarden hebben. Het ligt er maar net aan 
 ![global object](https://github.com/nadinevdbosch/blok-tech/blob/master/images/global-object.png)
 
 ## 'This' binnen een object
-Wanneer je this gebruikt binnen een object, dan krijg je het gehele object terug. (zie onderstaande code)
+Wanneer je this gebruikt binnen een object, dan zal this verwijzen naar het gehele object. (zie onderstaande code)
 ```
 const example = {
     functionOne() {
@@ -22,3 +22,26 @@ example.functionOne()
 
 // Geeft het hele object 'example' terug
 ```
+
+## Classes
+In javascript kunnen we ook gebruik maken van classes. Een class is een blok code die een object definieert met specifieke eigenschappen en/of functies voor dat object. In de onderstaande code zie je een voorbeeld van een class.
+
+```
+class car {
+    constructor(brand, model, color) {
+        this.brand = make;
+        this.model = model;
+        this.color = color;
+    }
+
+    getName() {
+        return "onze " this.brand + " " + this.model + " is " this.color ;
+    }
+}
+
+let car = new car("Nissan", "Qashqai", "White");
+```
+
+Hier verwijst het woordje this naar het specifieke exemplaar van de class 'car'
+
+

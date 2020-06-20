@@ -45,3 +45,11 @@ let car = new car("Nissan", "Qashqai", "White");
 Hier verwijst het woordje this naar het specifieke exemplaar van de class 'car'
 
 
+## Bronnen
+* Engel, D. (2019, 11 juni). Scope vs. Context in JavaScript - Better Programming. Geraadpleegd op 7 juni 2020, van https://medium.com/better-programming/scope-vs-context-in-javascript-b31818f58558
+
+* M. (2018, 13 juni). Javascript Classes — Under The Hood - tajawal. Geraadpleegd op 7 juni 2020, van https://medium.com/tech-tajawal/javascript-classes-under-the-hood-6b26d2667677
+
+* Rascia, T. (2020, 30 maart). Understanding Variables, Scope, and Hoisting in JavaScript. Geraadpleegd op 2 juni 2020, van https://www.digitalocean.com/community/tutorials/understanding-variables-scope-hoisting-in-javascript
+
+* Understanding Javascript ‘this’ keyword. (z.d.). Geraadpleegd op 7 juni 2020, van https://towardsdatascience.com/javascript-context-this-keyword-9a78a19d5786

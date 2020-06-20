@@ -13,3 +13,4 @@
 # frontend
 * [Progressive enhancement](https://github.com/nadinevdbosch/blok-tech/wiki/Progressive-enhancement)
 * [Scope](https://github.com/nadinevdbosch/blok-tech/wiki/Scope)
+* [Context](https://github.com/nadinevdbosch/blok-tech/wiki/Context)

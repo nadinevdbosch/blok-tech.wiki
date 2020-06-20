@@ -5,18 +5,20 @@ Context is eigenlijk de waarde van het ‘this’ keyword. Het ‘this’ keywor
 Het window in de webbrowser is een globaal object. Wanneer je dus in de global context (dus buiten alle functies) console.log(this) uit zou voeren, krijg je het window object terug (zie onderstaande afbeelding).
 Het this keyword kan dus verschillende waarden hebben. Het ligt er maar net aan waar het wordt gebruikt.
 
+![global object](https://github.com/nadinevdbosch/blok-tech/blob/master/images/global-object.png)
+
 ## 'This' binnen een object
 Wanneer je this gebruikt binnen een object, dan krijg je het gehele object terug. (zie onderstaande code)
 ```
 const example = {
     functionOne() {
-        return this
+        return this 
     }
     functionTwo() {
         return 'hello'
     }
 }
+example.functionOne() 
+
 // Geeft het hele object 'example' terug
 ```
-
-example.functionOne()

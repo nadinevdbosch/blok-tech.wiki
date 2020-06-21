@@ -15,3 +15,4 @@
 * [Scope](https://github.com/nadinevdbosch/blok-tech/wiki/Scope)
 * [Context](https://github.com/nadinevdbosch/blok-tech/wiki/Context)
 * [Hoisting](https://github.com/nadinevdbosch/blok-tech/wiki/Hoisting)
+* [Closures](https://github.com/nadinevdbosch/blok-tech/wiki/Closures)

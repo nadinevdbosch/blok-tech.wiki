@@ -1,5 +1,5 @@
 Closure houdt in dat innerfunctions wel toegang hebben tot de variabele in de outerfuncties
-
+```
 // global scope
 var test1 = "test1"
 
@@ -20,6 +20,7 @@ function function1() {
       }
     }
 }
+```
 
 ## Bronnen
 * Closure in JavaScript. (2020, 19 juni). Geraadpleegd op 20 juni 2020, van https://www.geeksforgeeks.org/closure-in-javascript/

@@ -10,7 +10,7 @@
 * [Static site](https://github.com/nadinevdbosch/blok-tech/wiki/Static-site)
 * [Technical research](https://github.com/nadinevdbosch/blok-tech/wiki/Technical-research)
 
-# frontend
+# Frontend A1
 * [Progressive enhancement](https://github.com/nadinevdbosch/blok-tech/wiki/Progressive-enhancement)
 * [Toepassen van PE](https://github.com/nadinevdbosch/blok-tech/wiki/Toepassen-van-PE)
 * [Scope](https://github.com/nadinevdbosch/blok-tech/wiki/Scope)

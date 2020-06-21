@@ -6,8 +6,8 @@ Dit wordt gedaan door eerst een versie te maken waarbij alle basisfuncties werke
 Progressive enhancement verbetert de gebruiksvriendelijkheid en toegankelijkheid van een website. Ook zorgt het ervoor dat de website beter geoptimaliseerd wordt voor zoekmachines.
 
 ## Cutting the mustard
-‘Cutting the mustard’  is een techniek waarbij door middel van feature detactien ondercheid gemaakt wordt tussen moderne en verouderde browsers.
-Wanneer de browsers de ‘cutting the mustard’ test niet doorstaan, krijgen ze de basisversie van de website te zien waarop alle basisfunctionaliteiten werken.
+‘Cutting the mustard’  is een techniek waarbij door middel van feature detection onderscheid gemaakt wordt tussen moderne en verouderde browsers.
+Wanneer de browsers de ‘cutting the mustard’ test niet doorstaan, krijgen ze de basisversie van de website te zien waarop alle basis functionaliteiten werken.
 Wanneer de browser de test wel doorstaat wordt de javaScript ingeladen en wordt de class ‘enhanced’ aan de html tag toegevoegd. Aan deze class kan je dan css koppelen die alleen voor moderne browsers beschikbaar is.
 
 ## Geen liften maar roltrappen

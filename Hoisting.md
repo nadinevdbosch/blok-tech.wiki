@@ -10,6 +10,7 @@ In de onderstaande afbeelding zie je de volgorde waarin variabele worden gedecla
 ![hoisting](https://github.com/nadinevdbosch/blok-tech/blob/master/images/hoisting.jpeg)
 
 Je kan in javascript ook een variabele tegelijkertijd declareren als initialiseren. (zie onderstaande code)
+
 ```var hello = 'Hello my friend'```
 
 Zoals ik al heb eerder heb genoemd worden alle variabelen- en functiedeclaraties naar de bovenkant van hun bereik 'gehesen'. De variabele declaraties worden ook al verwerkt voordat een code wordt uitgevoerd om zo errors zoals undefined te voorkomen.

@@ -12,6 +12,7 @@
 
 # frontend
 * [Progressive enhancement](https://github.com/nadinevdbosch/blok-tech/wiki/Progressive-enhancement)
+* [Toepassen van PE](https://github.com/nadinevdbosch/blok-tech/wiki/Toepassen-van-PE)
 * [Scope](https://github.com/nadinevdbosch/blok-tech/wiki/Scope)
 * [Context](https://github.com/nadinevdbosch/blok-tech/wiki/Context)
 * [Hoisting](https://github.com/nadinevdbosch/blok-tech/wiki/Hoisting)

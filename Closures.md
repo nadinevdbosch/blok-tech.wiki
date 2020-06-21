@@ -1,4 +1,9 @@
-Closure houdt in dat innerfunctions wel toegang hebben tot de variabele in de outerfuncties
+Closure houdt in dat innerfunctions wel toegang hebben tot de variabele in de outerfuncties. Dus binnen een functie kan je een variabele aanroepen die buiten de functie staat. 
+Zie het onderstaande voorbeeld. 
+* Wanneer je in function1 de variabele test3 probeert op te vragen, krijg je een error. Dit komt omdat de variabele in de innerfunction wordt gedeclareerd en een outerfunction heeft geen toegang tot de variabelen in hun innerfunctions. 
+* In function2 wordt de variabele test2 opgevraagd. Dit geeft de waarde van deze variabele terug, namelijk "test2". Dit gaat wel goed omdat de variabele is gedeclareerd in een outerfunction van function2. 
+* In function3 wordt een variabele aangeroepen die in de global scope is gedeclareerd, waar je altijd toegang tot hebt.
+
 ```
 // global scope
 var test1 = "test1"

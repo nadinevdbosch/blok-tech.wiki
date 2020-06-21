@@ -7,7 +7,7 @@ Hoisting is het javascript-meganisme dat ervoor zorgt dat functieverklaringen en
 # Hoisting variabelen
 In de onderstaande afbeelding zie je de volgorde waarin variabele worden gedeclareerd en geïnitialiseerd.
 
-AFBEELDING
+![hoisting](https://github.com/nadinevdbosch/blok-tech/blob/master/images/hoisting.jpeg)
 
 Je kan in javascript ook een variabele tegelijkertijd declareren als initialiseren. (zie onderstaande code)
 var hello = 'Hello my friend'
@@ -85,3 +85,12 @@ var hello =function() {
 
 ## Volgorde
 Doormiddel van hoisting worden variabelen en functies dus naar boven gehesen. Het is nog wel belangrijk om te onthouden in welke volgorde dit gebeurd. Het is namelijk zo dat Functiedeclaraties over variabele declaraties worden gehesen, maar niet over variabele toewijzingen. Daarom is het gewoon heel belangrijk dat weet in welke volgorde je functies en variabelen moet zetten.
+
+## bronnen
+* Hoisting. (2019, 23 maart). Geraadpleegd op 8 juni 2020, van https://developer.mozilla.org/nl/docs/Glossary/Hoisting
+
+* JavaScript | Hoisting. (2020, 8 januari). Geraadpleegd op 8 juni 2020, van https://www.geeksforgeeks.org/javascript-hoisting/
+
+* Sandhu, S. (2020, 5 juni). What is Hoisting in JavaScript? - JavaScript In Plain English. Geraadpleegd op 8 juni 2020, van https://medium.com/javascript-in-plain-english/https-medium-com-javascript-in-plain-english-what-is-hoisting-in-javascript-a63c1b2267a1
+
+* Wakio, M. (2017, 17 januari). Understanding Hoisting in JavaScript. Geraadpleegd op 7 juni 2020, van https://scotch.io/tutorials/understanding-hoisting-in-javascript

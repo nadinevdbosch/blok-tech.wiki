@@ -1,9 +1,7 @@
 Hoisting is het javascript-meganisme dat ervoor zorgt dat functieverklaringen en variabelen naar boven worden verplaatst voordat de code wordt uitgevoerd.
 
-or: variable is not defined``` terug in de console.
-
 # Hoisting variabelen
-Zoals ik al heb eerder heb genoemd worden alle variabelen- en functiedeclaraties naar de bovenkant van hun bereik 'gehesen'. De variabele declaraties worden ook al verwerkt voordat een code wordt uitgevoerd om zo errors zoals undefined te voorkomen.
+Zoals ik net zei, worden alle variabelen- en functiedeclaraties naar de bovenkant van hun bereik 'gehesen'. De variabele declaraties worden ook al verwerkt voordat een code wordt uitgevoerd om zo errors zoals undefined te voorkomen.
 
 Wanneer je een waarde meegeeft aan een niet gedeclareerde variabele, wordt het automatisch een globale variabele.(zie het onderstaande voorbeeld)
 ```
